@@ -1,0 +1,42 @@
+# Gradle
+.gradle/
+build/
+gradle/
+gradlew
+gradlew.bat
+build.gradle.kts
+settings.gradle.kts
+gradle.properties
+
+# Documentation/Markdown
+*.md
+
+# IDE
+/.idea/
+*.iws
+*.iml
+*.ipr
+/out/
+/.vscode/
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+/bin/
+
+# Claude Code
+/.claude/
+
+# Hytale assets and examples
+/DefaultAssets/
+/Hytale-Example-Plugin-main/
+*.zip
+
+# Runtime
+/run/
+
+# OS
+.DS_Store
